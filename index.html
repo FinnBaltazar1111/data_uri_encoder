@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data URI Encoder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Data URI Encoder</h1>
+    
+    <div id="dropzone">
+        <div id="dropzone-content">
+            <div id="dropzone-icon">📁</div>
+            <div id="dropzone-text">Drop a file here</div>
+            <div id="dropzone-subtext">or click to select</div>
+        </div>
+        <input type="file" id="fileInput" />
+    </div>
+    
+    <div id="output-section">
+        <div id="file-info">
+            <div class="info-item">
+                <div class="info-label">File Name</div>
+                <div class="info-value" id="fileName">-</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">MIME Type</div>
+                <div class="info-value" id="mimeType">-</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">File Size</div>
+                <div class="info-value" id="fileSize">-</div>
+            </div>
+        </div>
+        
+        <div id="output-container">
+            <textarea id="output" readonly placeholder="Data URI will appear here..."></textarea>
+            <div class="button-row">
+                <button id="copyBtn">Copy to Clipboard</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
